@@ -1,0 +1,12 @@
+kit/
+out/
+out2/
+STATE.md
+transcripts.tar.gz
+bundle.log
+check.log
+submit.log
+muse-usage.jsonl
+finish-pointclick.sh
+shottool/
+.DS_Store
